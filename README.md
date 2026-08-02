@@ -192,7 +192,7 @@ Built for performance and scalability using modern technologies.
 
 ## AI & Machine Learning
 
-- Llama-3.3-70B (Groq API)
+- Llama-3.3-70B (Hugging face API)
 - Sentence Transformers
 - Retrieval-Augmented Generation (RAG)
 
