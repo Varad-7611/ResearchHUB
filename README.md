@@ -80,7 +80,7 @@ I uploaded a research document transformer_research.pdf + What are the key resul
 - ChatGPT-style conversational interface
 - Streaming AI responses
 - Context-aware answers
-- Powered by **Llama-3.3-70B via Hugging face API*
+- Powered by **Llama-3.3-70B via GROQ API*
 
 The assistant helps researchers understand papers quickly.
 
@@ -192,7 +192,7 @@ Built for performance and scalability using modern technologies.
 
 ## AI & Machine Learning
 
-- Llama-3.3-70B (Hugging face API)
+- Llama-3.3-70B (GROQ API)
 - Sentence Transformers
 - Retrieval-Augmented Generation (RAG)
 
