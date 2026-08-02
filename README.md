@@ -80,7 +80,7 @@ I uploaded a research document transformer_research.pdf + What are the key resul
 - ChatGPT-style conversational interface
 - Streaming AI responses
 - Context-aware answers
-- Powered by **Llama-3.3-70B via Groq API**
+- Powered by **Llama-3.3-70B via Hugging face API*
 
 The assistant helps researchers understand papers quickly.
 
