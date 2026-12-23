@@ -301,6 +301,43 @@ research-hub/
 ```
 
 ---
+## Screenshots
+
+### LangSmith trace overview
+
+The trace list shows the RAG runs and the separate chunk-count run.
+
+<img width="1889" height="523" alt="Screenshot 2026-12-15 191052" src="https://github.com/user-attachments/assets/25e4410d-aa9a-492c-88a1-3995a5c2fc87" />
+
+
+### RAG run details
+
+The trace tree shows retrieval, prompt construction, and the Groq model invocation.
+
+<img width="1269" height="467" alt="Screenshot 2026-12-15 191203" src="https://github.com/user-attachments/assets/d84ff93f-9894-4ab6-90cd-b61409246848" />
+
+
+### Chunk metadata
+
+The trace metadata includes the number of documents and total chunks used for the question.
+
+<img width="1919" height="893" alt="Screenshot 2026-12-15 194520" src="https://github.com/user-attachments/assets/905f1121-5e7c-42a9-b7d1-34ba94ab0e9c" />
+
+
+### Monitoring summary
+
+The dashboard summary illustrates trace counts, latency, token usage/cost, and chunking information.
+
+<img width="1886" height="896" alt="Screenshot 2026-12-15 200455" src="https://github.com/user-attachments/assets/61753ea7-2164-47aa-a4ae-aefbc5e5737d" />
+
+
+### Cost and token dashboard
+
+LangSmith's **Cost & Tokens** view summarizes total and per-trace cost, along with output-token usage over time.
+
+<img width="1329" height="881" alt="Screenshot 2026-12-15 200953" src="https://github.com/user-attachments/assets/4c947fad-3c59-4ce7-9f6d-378d617391c6" />
+
+---
 
 # 🚀 Getting Started
 
@@ -441,7 +478,6 @@ Production stack includes:
 - Multi-agent research workflows
 
 ---
-# 
 
 ---
 
