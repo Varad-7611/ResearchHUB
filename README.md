@@ -25,7 +25,7 @@ The system uses **Retrieval-Augmented Generation (RAG)** with vector embeddings 
 
 ---
 
-# 📄 Research Paper Upload
+## 📄 Research Paper Upload
 
 Users can upload research papers in the following formats:
 
@@ -45,7 +45,7 @@ This allows the AI to answer questions directly from the uploaded research paper
 
 ---
 
-# 🔬 Research Paper Analysis
+## 🔬 Research Paper Analysis
 
 ResearchHUB AI can **analyze research papers automatically**.
 
@@ -75,7 +75,7 @@ I uploaded a research document transformer_research.pdf + What are the key resul
 
 ---
 
-# 🤖 AI Research Chat
+## 🤖 AI Research Chat
 
 - ChatGPT-style conversational interface
 - Streaming AI responses
@@ -86,7 +86,7 @@ The assistant helps researchers understand papers quickly.
 
 ---
 
-# 🔎 Web Search Capability
+## 🔎 Web Search Capability
 
 Users can instruct the AI to perform a web search.
 
@@ -106,7 +106,7 @@ The AI retrieves and summarizes relevant information from the web.
 
 ---
 
-# 📚 Ask Questions from Uploaded Documents
+## 📚 Ask Questions from Uploaded Documents
 
 Users can ask questions directly from uploaded research papers.
 
@@ -130,7 +130,7 @@ The system will:
 
 ---
 
-# 🧠 Agentic AI System
+## 🧠 Agentic AI System
 
 ResearchHUB uses an **Agentic AI architecture** that decides how to answer user queries.
 
@@ -144,7 +144,7 @@ This makes the assistant **task-aware and intelligent**.
 
 ---
 
-# 🎨 Premium Animated UI
+## 🎨 Premium Animated UI
 
 The platform includes a modern **SaaS-style interface** with:
 
@@ -156,7 +156,7 @@ The platform includes a modern **SaaS-style interface** with:
 
 ---
 
-# ⚡ Scalable Architecture
+## ⚡ Scalable Architecture
 
 Built for performance and scalability using modern technologies.
 
