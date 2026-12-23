@@ -478,11 +478,3 @@ Production stack includes:
 - Multi-agent research workflows
 
 ---
-
----
-
-# 👨‍💻 Authors
-
-Built with ❤️ by **ResearchHUB AI Team**
-
----
